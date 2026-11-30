@@ -1,0 +1,4 @@
+*.o
+philo
+.DS_Store
+.vscode/
